@@ -1,0 +1,8 @@
+class Solution:
+    def reverseBits(self, n: int) -> int:
+        result = 0
+        bits = list(format(n, '032b'))
+        for i in range(len(bits)):
+            result = result+ int(bits[i])*2**i
+        return result 
+    
